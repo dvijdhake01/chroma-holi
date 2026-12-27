@@ -185,7 +185,7 @@ Manual live-browser testing on the production link completed all five chapters, 
 
 ## Author and license
 
-**Dvij Dhake** — Second-year B.Tech Computer Engineering student, Trinity College of Engineering and Research, Pune.
+**DVIJ DHAKE**
 
 [GitHub](https://github.com/dvijdhake01) · [Portfolio](https://dvijdhake01.github.io/)
 
